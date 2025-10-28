@@ -25,12 +25,11 @@ python main.py --datadir ../datasets/family --exps_dir ../experiments
 
 ## 主要修改
 
-1. 将代码从Python 2.7升级到Python 3.9
 2. 将TensorFlow 1.0.1升级到TensorFlow 2.8.0，使用tf.compat.v1兼容模式
 3. 修复了Python 3语法不兼容问题（如xrange、整数除法、lambda函数参数等）
-4. 更新了文件操作模式（如pickle使用二进制模式）
+4. 更新了文件操作模式
 5. 优化了GPU内存使用设置
-
+6. 添加了更简单的中心控制器
 
 This is the implementation of Neural Logic Programming, proposed in the following paper:
 
@@ -38,10 +37,6 @@ This is the implementation of Neural Logic Programming, proposed in the followin
 Fan Yang, Zhilin Yang, William W. Cohen.
 NIPS 2017.
 
-## Requirements
-- Python 2.7
-- Numpy 
-- Tensorflow 1.0.1
 
 ## Quick start
 The following command starts training a dataset about family relations, and stores the experiment results in the folder `exps/demo/`.
