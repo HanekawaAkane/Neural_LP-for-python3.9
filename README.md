@@ -56,3 +56,6 @@ We use the experiment from Quick Start as an example. Change the folder names (d
 python eval/get_truths.py datasets/family
 python eval/evaluate.py --preds=exps/demo/test_predictions.txt --truths=datasets/family/truths.pckl
 ```
+
+This project is based on [OriginalRepoName](https://github.com/fanyangxyz/Neural-LP)
+by Fan Yang, licensed under the MIT License. We have modified and extended the code.
